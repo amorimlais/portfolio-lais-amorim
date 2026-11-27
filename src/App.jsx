@@ -31,8 +31,8 @@ const projectLinks = {
 const sectionIds = ['about', 'experience', 'projects', 'skills', 'education', 'contact'];
 
 const courses = [
-  { title: 'IA na Prática', place: 'Treina Recife' },
-  { title: 'Criação de Sistemas com IA (Vibe Coding)', place: 'Bruno Alcara' },
+  { title: 'IA na Prática', place: 'Treina Recife', hours: '12h' },
+  { title: 'Criação de Sistemas com IA (Vibe Coding)', place: 'Bruno Alcara', hours: '16h' },
   { title: 'Intensivo de Automação e Agentes de IA', place: 'Mackenzie', hours: '4h' },
   { title: 'Novas Tecnologias para a Transformação Digital', place: 'ENAP', hours: '30h' },
   { title: 'Lógica de Programação: Mergulhe em JavaScript', place: 'Alura', hours: '6h' },
