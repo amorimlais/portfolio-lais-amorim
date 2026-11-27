@@ -73,3 +73,33 @@
   .contact-photo{width:64px;height:64px;right:22px;top:24px;box-shadow:none}
 }
 .project-odonto .project-icon{background:#e9f6f8;color:#3b97a8}.project-calculadora .project-icon{background:#fdecee;color:#d0485a}.project-tesla .project-icon{background:#f1f2f5;color:#4a4f63}
+
+/* ===== Experiência profissional ===== */
+.experience-list{border-top:1px solid var(--ink)}
+.experience-item{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:34px 14px;border-bottom:1px solid var(--line)}
+.experience-period{display:grid;gap:12px;align-content:start;justify-items:start;font:12px 'DM Mono',monospace;color:#9b8df0;padding-top:6px}
+.experience-badge{display:inline-flex;align-items:center;gap:7px;font:600 10px 'DM Sans',sans-serif;color:#3d9b7c;background:#e8f7f2;border-radius:30px;padding:5px 10px}
+.experience-main h3{font:800 clamp(20px,2.2vw,27px)/1.2 Manrope,sans-serif;letter-spacing:-.8px;color:#292d43;margin:0 0 10px}
+.experience-org{font-size:13px;font-weight:700;color:#5f51c9}
+.experience-org span{display:block;font-weight:400;color:#898da0;font-size:11px;margin-top:4px}
+.experience-main ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.experience-main li{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.7;color:#74798d}
+.experience-main li svg{color:#7c6ce2;flex-shrink:0;margin-top:4px}
+
+/* ===== Conhecimentos (4 grupos) e formação ===== */
+.skills-grid{grid-template-columns:repeat(4,1fr);gap:28px}
+.project-chatbot .project-icon{background:#eaf3ff;color:#508be3}.project-sap .project-icon{background:#f1f2f5;color:#4a4f63}.project-ciclogov .project-icon{background:#e8f7f2;color:#3d9b7c}
+.education-first{margin-top:0;border-top:0;padding-top:0}
+.education-section{padding-bottom:60px}
+
+@media(max-width:900px){
+  .skills-grid{grid-template-columns:repeat(2,1fr)}
+  .experience-item{grid-template-columns:150px 1fr;gap:24px}
+}
+@media(max-width:680px){
+  .skills-grid{grid-template-columns:1fr}
+  .experience-item{grid-template-columns:1fr;gap:12px;padding:26px 0}
+  .experience-period{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:0}
+  h1{font-size:clamp(32px,10vw,58px);letter-spacing:-2px}
+  .education-section{padding-bottom:40px}
+}
