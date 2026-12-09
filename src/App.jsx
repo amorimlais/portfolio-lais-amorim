@@ -3,7 +3,7 @@ import photo from './assets/lais.png';
 import {
   ArrowDownRight, ArrowUpRight, Award, Bot, Boxes, BrainCircuit, Calculator, Check,
   Code2, ExternalLink, Globe2, GraduationCap, HeartHandshake, Languages, Mail,
-  Menu, Network, ShieldCheck, Sparkles, Stethoscope, X
+  Menu, Network, ShieldCheck, Sparkles, Stethoscope, Waves, X
 } from 'lucide-react';
 
 const email = 'laisb.lamorim@gmail.com';
@@ -12,6 +12,7 @@ const links = {
   github: 'https://github.com/amorimlais',
   linkedin: 'https://www.linkedin.com/in/lais-amorim-6a350a303',
   email: `mailto:${email}`,
+  vidaaquatica: 'https://vida-aaquatica.vercel.app/demo',
   veritas: 'https://front-veritas-ai.vercel.app/',
   acolher: 'https://acao-acolher.netlify.app/',
   tesla: 'https://github.com/amorimlais/site-replica-tesla',
@@ -21,6 +22,7 @@ const links = {
 
 // Links exibidos no modal de cada projeto: 'site' (demonstração) ou 'repo' (GitHub)
 const projectLinks = {
+  vidaaquatica: ['site', links.vidaaquatica],
   veritas: ['site', links.veritas],
   acolher: ['site', links.acolher],
   odonto: ['repo', links.odonto],
@@ -87,6 +89,7 @@ const copy = {
     projectsIntro: 'Projetos profissionais, acadêmicos e pessoais — de sistemas institucionais a soluções com Inteligência Artificial e automação.',
     projects: [
       { id: 'ciclogov', title: 'CicloGov', type: 'Desenvolvimento de sistemas · Gestão de contratos', desc: 'Sistema de gestão de contratos do IASSEPE, com participação na criação de protótipos, no desenvolvimento e na documentação técnica.', detail: 'Participação no desenvolvimento do CicloGov, sistema voltado à gestão de contratos no IASSEPE. A atuação envolve a criação de protótipos e interfaces, o apoio ao desenvolvimento e aprimoramento do sistema e a elaboração e atualização da documentação técnica.', note: 'Por se tratar de um sistema institucional, código, telas e dados internos não são publicados.', tags: ['Desenvolvimento de sistemas', 'Prototipação', 'Documentação técnica'], icon: 'code', status: 'Experiência profissional · IASSEPE' },
+      { id: 'vidaaquatica', title: 'Natação Vida Aquática', type: 'Sistema web · Gestão de escola de natação', desc: 'Sistema completo de gestão para uma escola de natação: alunos, turmas, mensalidades, frequência, pré-matrículas e portal da família.', detail: 'Sistema web de gestão desenvolvido para uma escola de natação real. Reúne cadastro de alunos e responsáveis, turmas e horários, controle de mensalidades e pagamentos, chamada e reposições, pré-matrícula on-line, relatórios, mensagens prontas para WhatsApp e um portal em que as famílias acompanham mensalidades e confirmam presença pelo celular. A segurança foi tratada desde o início: controle de acesso por linha no banco (RLS), funções protegidas, auditoria das alterações financeiras e cabeçalhos de segurança no site. A versão de demonstração roda com dados fictícios dentro do próprio navegador, sem acesso aos dados reais. Feito com React, Vite, Supabase (PostgreSQL) e Vercel.', tags: ['React', 'Supabase · PostgreSQL', 'Segurança (RLS)', 'Vercel'], icon: 'waves', status: 'Projeto real · Demonstração on-line', note: 'Demonstração com dados fictícios: navegue e teste à vontade, nada é salvo.' },
       { id: 'veritas', title: 'Veritas AI', type: 'IA · Detecção de fake news', desc: 'Plataforma para identificação e análise de informações potencialmente falsas, com Inteligência Artificial e classificação de conteúdo.', detail: 'O Veritas AI é uma plataforma de detecção de fake news voltada à identificação e análise de informações potencialmente falsas. O projeto envolveu Inteligência Artificial, classificação de conteúdo, processamento de dados e o desenvolvimento da interface digital da plataforma.', tags: ['Inteligência Artificial', 'Classificação de conteúdo', 'Processamento de dados', 'Interface digital'], icon: 'shield', status: 'Projeto acadêmico' },
       { id: 'chatbot', title: 'Chatbot para PDF e Excel', type: 'IA conversacional · Automação', desc: 'Chatbot para leitura e edição automatizada de documentos PDF e planilhas Excel (XLSX), desenvolvido em Residência Tecnológica.', detail: 'Projeto desenvolvido na Residência Tecnológica do Embarque Tecnológico, com a TPF Engenharia. A solução é um chatbot para leitura e edição automatizada de documentos PDF e planilhas Excel (XLSX), com foco em IA conversacional e automação de tarefas.', tags: ['IA conversacional', 'Automação de tarefas', 'PDF', 'Excel (XLSX)'], icon: 'bot', status: 'Residência Tecnológica · TPF Engenharia' },
       { id: 'acolher', title: 'Ação Acolher', type: 'Desenvolvimento web · Impacto social', desc: 'Website de projeto social para divulgação de ações e mobilização de voluntários.', detail: 'Website desenvolvido para comunicar a iniciativa, apresentar as ações sociais e facilitar o contato com pessoas interessadas em voluntariar. É um exemplo de como experiências digitais podem apoiar a organização e a mobilização social.', tags: ['Desenvolvimento web', 'UX', 'Impacto social'], icon: 'heart', status: 'Projeto social' },
@@ -168,6 +171,7 @@ const copy = {
     projectsIntro: 'Professional, academic, and personal projects — from institutional systems to solutions using Artificial Intelligence and automation.',
     projects: [
       { id: 'ciclogov', title: 'CicloGov', type: 'Software development · Contract management', desc: 'IASSEPE’s contract management system, where I contribute to prototyping, development, and technical documentation.', detail: 'Contribution to the development of CicloGov, a contract management system at IASSEPE. The work involves creating prototypes and interfaces, supporting the development and improvement of the system, and writing and updating its technical documentation.', note: 'As an institutional system, its code, screens, and internal data are not published.', tags: ['Software development', 'Prototyping', 'Technical documentation'], icon: 'code', status: 'Professional experience · IASSEPE' },
+      { id: 'vidaaquatica', title: 'Natação Vida Aquática', type: 'Web system · Swim school management', desc: 'A full management system for a swim school: students, classes, monthly fees, attendance, pre-enrollment and a family portal.', detail: 'A web management system built for a real swim school. It covers students and guardians, classes and schedules, monthly fees and payments, attendance and make-up classes, online pre-enrollment, reports, ready-made WhatsApp messages, and a portal where families track fees and confirm attendance from their phones. Security was built in from the start: row-level access control in the database (RLS), protected functions, an audit trail for financial changes, and security headers on the site. The demo runs with fictitious data entirely in the browser, with no access to real data. Built with React, Vite, Supabase (PostgreSQL) and Vercel.', tags: ['React', 'Supabase · PostgreSQL', 'Security (RLS)', 'Vercel'], icon: 'waves', status: 'Real-world project · Live demo', note: 'Demo with fictitious data: explore freely, nothing is saved.' },
       { id: 'veritas', title: 'Veritas AI', type: 'AI · Fake news detection', desc: 'A platform for identifying and analyzing potentially false information, using Artificial Intelligence and content classification.', detail: 'Veritas AI is a fake news detection platform focused on identifying and analyzing potentially false information. The project involved Artificial Intelligence, content classification, data processing, and the development of the platform’s digital interface.', tags: ['Artificial Intelligence', 'Content classification', 'Data processing', 'Digital interface'], icon: 'shield', status: 'Academic project' },
       { id: 'chatbot', title: 'PDF & Excel chatbot', type: 'Conversational AI · Automation', desc: 'A chatbot for automated reading and editing of PDF documents and Excel (XLSX) spreadsheets, built during a Tech Residency.', detail: 'Project developed during the Embarque Tecnológico Tech Residency with TPF Engenharia. The solution is a chatbot for automated reading and editing of PDF documents and Excel (XLSX) spreadsheets, focused on conversational AI and task automation.', tags: ['Conversational AI', 'Task automation', 'PDF', 'Excel (XLSX)'], icon: 'bot', status: 'Tech Residency · TPF Engenharia' },
       { id: 'acolher', title: 'Ação Acolher', type: 'Web development · Social impact', desc: 'A website for a social project, promoting its initiatives and helping mobilize volunteers.', detail: 'A website built to communicate the initiative, present its social activities, and make it easier for interested people to volunteer. It shows how digital experiences can support social organization and engagement.', tags: ['Web development', 'UX', 'Social impact'], icon: 'heart', status: 'Social project' },
@@ -206,6 +210,7 @@ const copy = {
 
 function ProjectIcon({ name, size = 22 }) {
   if (name === 'shield') return <ShieldCheck size={size}/>;
+  if (name === 'waves') return <Waves size={size}/>;
   if (name === 'robot') return <BrainCircuit size={size}/>;
   if (name === 'heart') return <HeartHandshake size={size}/>;
   if (name === 'stethoscope') return <Stethoscope size={size}/>;
